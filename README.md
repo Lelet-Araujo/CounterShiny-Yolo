@@ -1,5 +1,9 @@
 # CounterShiny-Yolo
 
+> **Projeto piloto em desenvolvimento**
+>
+> Versão experimental para testes. Os modelos foram avaliados com sprites sintéticos e ainda precisam de validação em partidas reais. Confira os recortes e as contagens.
+
 Detector visual experimental para as Pokédex regionais de Kanto e Johto de FireRed e SoulSilver. O manifesto reúne 256 espécies únicas das listas regionais da PokéAPI. A lista inclui espécies regionais que podem exigir evolução ou troca e não garante disponibilidade em uma única versão ou partida.
 
 O YOLO localiza candidatos e um classificador visual compara os recortes com as espécies selecionadas. O contador por texto está no repositório independente [CounterShiny](https://github.com/Lelet-Araujo/CounterShiny).
