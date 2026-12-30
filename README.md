@@ -1,5 +1,7 @@
 # CounterShiny-Yolo
 
+**Direitos autorais** · Consulte [DIREITOS-AUTORAIS.md](./DIREITOS-AUTORAIS.md) e as condições de licenciamento da Ultralytics.
+
 > **Projeto piloto em desenvolvimento**
 >
 > Versão experimental para testes. Os modelos foram avaliados com sprites sintéticos e ainda precisam de validação em partidas reais. Confira os recortes e as contagens.
