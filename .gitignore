@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+cache/
+captures/
+datasets/
+runs/
+*.log
+*.tmp
+*.cache
+models/*.pt
+!models/pokemon-detector.pt
+!models/pokemon-classifier.pt

@@ -1,0 +1,6 @@
+ultralytics==8.4.268
+opencv-python>=4.9,<6
+numpy>=1.26,<3
+Pillow>=10,<13
+mss>=9,<11
+pywin32>=306; sys_platform == "win32"

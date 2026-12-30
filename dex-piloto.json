@@ -1,0 +1,1945 @@
+[
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "ivysaur",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "venusaur",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "charmeleon",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "wartortle",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "blastoise",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "caterpie",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "metapod",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "butterfree",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "weedle",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "kakuna",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "beedrill",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "pidgey",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "pidgeotto",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "pidgeot",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "rattata",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "raticate",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "spearow",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "fearow",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "ekans",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "arbok",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "raichu",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "sandshrew",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "sandslash",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "nidoran-f",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "nidorina",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "nidoqueen",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "nidoran-m",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "nidorino",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "nidoking",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "clefairy",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "clefable",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "vulpix",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "ninetales",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "jigglypuff",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "wigglytuff",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "zubat",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "golbat",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "oddish",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "gloom",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "vileplume",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "paras",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "parasect",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "venonat",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "venomoth",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "diglett",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "dugtrio",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "meowth",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "persian",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "psyduck",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "golduck",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "mankey",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "primeape",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "growlithe",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "arcanine",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "poliwag",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "poliwhirl",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "poliwrath",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "abra",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "kadabra",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "alakazam",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "machop",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "machoke",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "machamp",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "bellsprout",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "weepinbell",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "victreebel",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "tentacool",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "tentacruel",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "geodude",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "graveler",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "golem",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "ponyta",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "rapidash",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "slowpoke",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "slowbro",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "magnemite",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "magneton",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "farfetchd",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "doduo",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "dodrio",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "seel",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "dewgong",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "grimer",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "muk",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "shellder",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "cloyster",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "gastly",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "haunter",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "gengar",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "onix",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "drowzee",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "hypno",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "krabby",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "kingler",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "voltorb",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "electrode",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "exeggcute",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "exeggutor",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "cubone",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "marowak",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "hitmonlee",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "hitmonchan",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "lickitung",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "koffing",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "weezing",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "rhyhorn",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "rhydon",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "chansey",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "tangela",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "kangaskhan",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "horsea",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "seadra",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "goldeen",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "seaking",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "staryu",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "starmie",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "mr-mime",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "scyther",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "jynx",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "electabuzz",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "magmar",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "pinsir",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "tauros",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "magikarp",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "gyarados",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "lapras",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "ditto",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "eevee",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "vaporeon",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "jolteon",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "flareon",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "porygon",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "omanyte",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "omastar",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "kabuto",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "kabutops",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "aerodactyl",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "snorlax",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "articuno",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "zapdos",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "moltres",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "dratini",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "dragonair",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "dragonite",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "mewtwo",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "mew",
+    "dex": [
+      "firered-kanto",
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "chikorita",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "bayleef",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "meganium",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "cyndaquil",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "quilava",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "typhlosion",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "totodile",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "croconaw",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "feraligatr",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "sentret",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "furret",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "hoothoot",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "noctowl",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "ledyba",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "ledian",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "spinarak",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "ariados",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "crobat",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "chinchou",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 171,
+    "name": "lanturn",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "pichu",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "cleffa",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "igglybuff",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 175,
+    "name": "togepi",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 176,
+    "name": "togetic",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "natu",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "xatu",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 179,
+    "name": "mareep",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "flaaffy",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "ampharos",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "bellossom",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "marill",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "azumarill",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "sudowoodo",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "politoed",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "hoppip",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "skiploom",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "jumpluff",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "aipom",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "sunkern",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "sunflora",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "yanma",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "wooper",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "quagsire",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "espeon",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "umbreon",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 198,
+    "name": "murkrow",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 199,
+    "name": "slowking",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 200,
+    "name": "misdreavus",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "unown",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "wobbuffet",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "girafarig",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "pineco",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "forretress",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "dunsparce",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "gligar",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "steelix",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "snubbull",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "granbull",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "qwilfish",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "scizor",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 213,
+    "name": "shuckle",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 214,
+    "name": "heracross",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "sneasel",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 216,
+    "name": "teddiursa",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 217,
+    "name": "ursaring",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 218,
+    "name": "slugma",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 219,
+    "name": "magcargo",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 220,
+    "name": "swinub",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 221,
+    "name": "piloswine",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 222,
+    "name": "corsola",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 223,
+    "name": "remoraid",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 224,
+    "name": "octillery",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 225,
+    "name": "delibird",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 226,
+    "name": "mantine",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 227,
+    "name": "skarmory",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 228,
+    "name": "houndour",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 229,
+    "name": "houndoom",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 230,
+    "name": "kingdra",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 231,
+    "name": "phanpy",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 232,
+    "name": "donphan",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 233,
+    "name": "porygon2",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 234,
+    "name": "stantler",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 235,
+    "name": "smeargle",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 236,
+    "name": "tyrogue",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 237,
+    "name": "hitmontop",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 238,
+    "name": "smoochum",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "elekid",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 240,
+    "name": "magby",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 241,
+    "name": "miltank",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 242,
+    "name": "blissey",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 243,
+    "name": "raikou",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 244,
+    "name": "entei",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 245,
+    "name": "suicune",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 246,
+    "name": "larvitar",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 247,
+    "name": "pupitar",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 248,
+    "name": "tyranitar",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 249,
+    "name": "lugia",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 250,
+    "name": "ho-oh",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 251,
+    "name": "celebi",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 424,
+    "name": "ambipom",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 463,
+    "name": "lickilicky",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 465,
+    "name": "tangrowth",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 469,
+    "name": "yanmega",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  },
+  {
+    "id": 473,
+    "name": "mamoswine",
+    "dex": [
+      "soulsilver-johto"
+    ]
+  }
+]

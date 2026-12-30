@@ -1,0 +1,9 @@
+{
+  "groups": 32,
+  "positive_detected": 32,
+  "scene_correct_iou_05": 32,
+  "negative_accepted": 0,
+  "threshold": 0.82,
+  "seconds": 3.58,
+  "warning": "Amostra sintética com sprites de origem compartilhados. Não mede desempenho em jogos reais."
+}

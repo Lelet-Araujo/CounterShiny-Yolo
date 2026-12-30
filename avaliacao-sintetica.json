@@ -1,0 +1,7 @@
+{
+  "sample_groups": 256,
+  "top1_correct": 255,
+  "accepted_at_082": 255,
+  "wrong_accepted_at_082": 0,
+  "warning": "Validação sintética com os mesmos sprites de origem. Não mede precisão em jogos reais."
+}
